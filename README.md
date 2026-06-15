@@ -57,24 +57,6 @@ travel-survey-analysis/
 ├── Stat-1.ipynb
 └── README.md
 ```
-
-## How to Run
-
-1. Place the required data files in the same folder as the notebook.
-2. Install the required libraries:
-
-```bash
-pip install pandas numpy jupyter
-```
-
-3. Open the notebook:
-
-```bash
-jupyter notebook Stat-1.ipynb
-```
-
-4. Run the cells in order.
-
 ## Skills Demonstrated
 
 * Data cleaning
